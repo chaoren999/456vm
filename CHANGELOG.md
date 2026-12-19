@@ -1,0 +1,512 @@
+# 版本更新记录 / Changelog
+
+本文件由签名版本清单 `releases.json` 自动生成。
+
+## v1.0.18 (2026-12-19)
+
+- **macOS (Apple Silicon)**：`456vm-1.0.18-mac-20261219.dmg`（最低系统：macOS 13，SHA-256：`8240741a49b495a93308e46eb901191e961c429de2df1394a27d37ac7644eae6`）— [官方下载](https://iso.456.com.cn/456vm-1.0.18-mac-20261219.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.18)
+  - 新增代理表单填写方式：选择协议（SOCKS5 / HTTP / HTTPS）并分别填写 IP、端口、账号与密码即可添加或绑定代理，特殊字符自动编码
+  - 支持智能粘贴识别：在代理表单或批量导入中直接粘贴 IP:端口:账号:密码 等常见格式即可自动拆解填入
+  - [zh-TW] 新增代理表單填寫方式：選擇協定（SOCKS5 / HTTP / HTTPS）並分別填寫 IP、連接埠、帳號與密碼即可新增或綁定代理，特殊字元自動編碼
+  - [zh-TW] 支援智慧貼上辨識：在代理表單或批次匯入中直接貼上 IP:連接埠:帳號:密碼 等常見格式即可自動拆解填入
+  - [en-US] Added a structured proxy form: choose a protocol (SOCKS5, HTTP, or HTTPS) and enter the IP, port, username, and password separately when adding proxies or binding them to profiles, with automatic encoding for special characters
+  - [en-US] Added smart paste recognition: paste common vendor formats such as IP:port:username:password into the form or bulk import to split and fill fields automatically
+  - [ru-RU] Добавлена форма ввода прокси: выберите протокол (SOCKS5, HTTP или HTTPS) и укажите IP, порт, логин и пароль в отдельных полях при добавлении прокси или привязке к профилям (спецсимволы кодируются автоматически)
+  - [ru-RU] Добавлено умное распознавание при вставке: строки формата IP:порт:логин:пароль автоматически разбираются по полям в форме и при массовом импорте
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.18.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.18.tar.gz
+
+## v1.0.17 (2026-12-19)
+
+- **Windows (x64)**：`456vm-setup-1.0.17-20261219.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`cb88d70a08265ff8fa54bdeb7a19f83792ea64e3184dc55921f43e9a70879207`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.17-20261219.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.17)
+  - 新增「问题反馈」页面，支持直接粘贴或拖拽截图、录屏视频与文字反馈并实时接收客服回复
+  - 修复 macOS 26 及更早系统版本创建 Windows 环境最后一步偶发崩溃的问题
+  - 优化环境二次创建速度，支持本地离线预热缓存加速同母盘新环境初始化
+  - 优化安装与升级体验，覆盖安装或启动新版时自动优雅退出无运行任务的老版本程序
+  - [zh-TW] 新增「問題回報」頁面，支援直接貼上或拖曳截圖、螢幕錄影與文字回報並即時接收客服回覆
+  - [zh-TW] 修復 macOS 26 及更早系統版本建立 Windows 環境最後一步偶發崩潰的問題
+  - [zh-TW] 最佳化環境二次建立速度，支援本機離線預熱快取加速同母盤新環境初始化
+  - [zh-TW] 最佳化安裝與升級體驗，覆蓋安裝或啟動新版時自動優雅退出無執行中任務的舊版程式
+  - [en-US] Added a rich-media Bug Feedback page supporting direct clipboard paste or drag-and-drop of screenshots, screen recordings, and text with real-time support replies
+  - [en-US] Fixed a crash during the final initialization step of Windows environments on macOS 26 and earlier macOS releases
+  - [en-US] Accelerated secondary environment creation with a streamlined pipeline and local offline warm-base caching
+  - [en-US] Improved installer and upgrade flow to automatically and gracefully exit idle older versions
+  - [ru-RU] Добавлен раздел «Обратная связь» с поддержкой прямой вставки из буфера обмена и перетаскивания скриншотов, видеозаписей экрана и текста с ответами поддержки в реальном времени
+  - [ru-RU] Исправлен сбой на завершающем шаге инициализации сред Windows в macOS 26 и более ранних версиях macOS
+  - [ru-RU] Ускорено повторное создание сред благодаря оптимизации конвейера инициализации и локальному офлайн-кэшу прогретого базового образа
+  - [ru-RU] Улучшены установка и обновление: прежняя версия без активных задач теперь автоматически и корректно завершается
+- **macOS (Apple Silicon)**：`456vm-1.0.17-mac-20261219.dmg`（最低系统：macOS 13，SHA-256：`0f847dd747233c770495111d97833184e5b17060a8ff7bae427e7ac43179a0e6`）— [官方下载](https://iso.456.com.cn/456vm-1.0.17-mac-20261219.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.17)
+  - 新增「问题反馈」页面，支持直接粘贴或拖拽截图、录屏视频与文字反馈并实时接收客服回复
+  - 修复 macOS 26 及更早系统版本创建 Windows 环境最后一步偶发崩溃的问题
+  - 优化环境二次创建速度，支持本地离线预热缓存加速同母盘新环境初始化
+  - 优化安装与升级体验，覆盖安装或启动新版时自动优雅退出无运行任务的老版本程序
+  - [zh-TW] 新增「問題回報」頁面，支援直接貼上或拖曳截圖、螢幕錄影與文字回報並即時接收客服回覆
+  - [zh-TW] 修復 macOS 26 及更早系統版本建立 Windows 環境最後一步偶發崩潰的問題
+  - [zh-TW] 最佳化環境二次建立速度，支援本機離線預熱快取加速同母盤新環境初始化
+  - [zh-TW] 最佳化安裝與升級體驗，覆蓋安裝或啟動新版時自動優雅退出無執行中任務的舊版程式
+  - [en-US] Added a rich-media Bug Feedback page supporting direct clipboard paste or drag-and-drop of screenshots, screen recordings, and text with real-time support replies
+  - [en-US] Fixed a crash during the final initialization step of Windows environments on macOS 26 and earlier macOS releases
+  - [en-US] Accelerated secondary environment creation with a streamlined pipeline and local offline warm-base caching
+  - [en-US] Improved installer and upgrade flow to automatically and gracefully exit idle older versions
+  - [ru-RU] Добавлен раздел «Обратная связь» с поддержкой прямой вставки из буфера обмена и перетаскивания скриншотов, видеозаписей экрана и текста с ответами поддержки в реальном времени
+  - [ru-RU] Исправлен сбой на завершающем шаге инициализации сред Windows в macOS 26 и более ранних версиях macOS
+  - [ru-RU] Ускорено повторное создание сред благодаря оптимизации конвейера инициализации и локальному офлайн-кэшу прогретого базового образа
+  - [ru-RU] Улучшены установка и обновление: прежняя версия без активных задач теперь автоматически и корректно завершается
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.17.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.17.tar.gz
+
+## v1.0.16 (2026-12-19)
+
+- **Windows (x64)**：`456vm-setup-1.0.16-20261219.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`d7a38853b205147e85a49110917fa5d5bceef00f821bffc31d33e7bdf29342be`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.16-20261219.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.16)
+  - 修复部分禁连 .cn 域名或中国大陆 IP 的海外住宅代理在检测代理及环境启动时误报网络不可达的问题
+  - [zh-TW] 修復部分禁連 .cn 網域或中國大陸 IP 的海外住宅代理在檢測代理及環境啟動時誤報網路無法連線的問題
+  - [en-US] Fixed false network-unreachable errors during proxy testing and environment startup when using overseas residential proxies that block .cn domains or mainland China IPs
+  - [ru-RU] Исправлена ложная ошибка недоступности сети при проверке прокси и запуске окружения через зарубежные резидентские прокси, блокирующие домены .cn или IP-адреса материкового Китая
+- **macOS (Apple Silicon)**：`456vm-1.0.16-mac-20261219.dmg`（最低系统：macOS 13，SHA-256：`55ebc9cb2027f140f136524243664ae6f0894574e804c63dc2a49a03362c69a9`）— [官方下载](https://iso.456.com.cn/456vm-1.0.16-mac-20261219.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.16)
+  - 修复部分禁连 .cn 域名或中国大陆 IP 的海外住宅代理在检测代理及环境启动时误报网络不可达的问题
+  - [zh-TW] 修復部分禁連 .cn 網域或中國大陸 IP 的海外住宅代理在檢測代理及環境啟動時誤報網路無法連線的問題
+  - [en-US] Fixed false network-unreachable errors during proxy testing and environment startup when using overseas residential proxies that block .cn domains or mainland China IPs
+  - [ru-RU] Исправлена ложная ошибка недоступности сети при проверке прокси и запуске окружения через зарубежные резидентские прокси, блокирующие домены .cn или IP-адреса материкового Китая
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.16.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.16.tar.gz
+
+## v1.0.15 (2026-12-18)
+
+- **Windows (x64)**：`456vm-setup-1.0.15-20261218.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`c77d1670d19ed602f4474a46a0937ff3e58fc558b88753bcb9916fc9bfe361de`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.15-20261218.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.15)
+  - 新增新用户注册默认赠送 3 天个人版免费体验（含独立代理与整机硬件指纹）
+  - 优化体验与套餐到期后的续费、卡密兑换及邀请好友领时长引导
+  - [zh-TW] 新增新用戶註冊預設贈送 3 天個人版免費體驗（含獨立代理與整機硬體指紋）
+  - [zh-TW] 最佳化體驗與方案到期後的續約、序號兌換及邀請好友領時長引導
+  - [en-US] Added a 3-day Personal (Starter) free trial by default for new user signups (includes dedicated proxy and full-machine hardware fingerprint)
+  - [en-US] Improved post-expiry renewal, activation code redemption, and friend-referral reward guidance
+  - [ru-RU] Добавлен бесплатный 3-дневный пробный период тарифа «Старт» по умолчанию при регистрации новых пользователей (включая выделенный прокси и полный аппаратный отпечаток)
+  - [ru-RU] Улучшены подсказки по продлению, активации кодов и получению бонусных дней за приглашение друзей после истечения срока доступа
+- **macOS (Apple Silicon)**：`456vm-1.0.15-mac-20261218.dmg`（最低系统：macOS 13，SHA-256：`5b5f792338d596b208136bd1e1e0a940c29ffb4b5a77d701083cb7de632d8bf1`）— [官方下载](https://iso.456.com.cn/456vm-1.0.15-mac-20261218.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.15)
+  - 新增新用户注册默认赠送 3 天个人版免费体验（含独立代理与整机硬件指纹）
+  - 优化体验与套餐到期后的续费、卡密兑换及邀请好友领时长引导
+  - [zh-TW] 新增新用戶註冊預設贈送 3 天個人版免費體驗（含獨立代理與整機硬體指紋）
+  - [zh-TW] 最佳化體驗與方案到期後的續約、序號兌換及邀請好友領時長引導
+  - [en-US] Added a 3-day Personal (Starter) free trial by default for new user signups (includes dedicated proxy and full-machine hardware fingerprint)
+  - [en-US] Improved post-expiry renewal, activation code redemption, and friend-referral reward guidance
+  - [ru-RU] Добавлен бесплатный 3-дневный пробный период тарифа «Старт» по умолчанию при регистрации новых пользователей (включая выделенный прокси и полный аппаратный отпечаток)
+  - [ru-RU] Улучшены подсказки по продлению, активации кодов и получению бонусных дней за приглашение друзей после истечения срока доступа
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.15.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.15.tar.gz
+
+## v1.0.14 (2026-12-17)
+
+- **Windows (x64)**：`456vm-setup-1.0.14-20261217.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`1ab3e53a91dbf8be5e6f0322d1372dfa0ccd27211c2d657e72c26114153f660d`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.14-20261217.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.14)
+  - 修复至强 E5 等处理器电脑上 Windows 虚拟机初始化最后一步超时失败的问题
+  - 提升系统初始化原地重启与开机代理握手的串口通信稳定性
+  - [zh-TW] 修復 Xeon E5 等處理器電腦上 Windows 虛擬機初始化最後一步逾時失敗的問題
+  - [zh-TW] 提升系統初始化原地重啟與開機代理握手的序列埠通訊穩定性
+  - [en-US] Fixed a timeout in the final step of Windows VM initialization on Xeon E5 and slower CPUs
+  - [en-US] Improved serial handshake stability across in-place reboots during system setup
+  - [ru-RU] Исправлен сбой по тайм-ауту на последнем шаге инициализации ВМ Windows на процессорах Xeon E5 и более медленных ЦП
+  - [ru-RU] Повышена стабильность обмена по последовательному порту при перезагрузках во время настройки системы
+- **macOS (Apple Silicon)**：`456vm-1.0.14-mac-20261217.dmg`（最低系统：macOS 13，SHA-256：`8414eaa2637bb27012629d26021770856357f12bb0f89183212f40271337121b`）— [官方下载](https://iso.456.com.cn/456vm-1.0.14-mac-20261217.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.14)
+  - 修复至强 E5 等处理器电脑上 Windows 虚拟机初始化最后一步超时失败的问题
+  - 提升系统初始化原地重启与开机代理握手的串口通信稳定性
+  - [zh-TW] 修復 Xeon E5 等處理器電腦上 Windows 虛擬機初始化最後一步逾時失敗的問題
+  - [zh-TW] 提升系統初始化原地重啟與開機代理握手的序列埠通訊穩定性
+  - [en-US] Fixed a timeout in the final step of Windows VM initialization on Xeon E5 and slower CPUs
+  - [en-US] Improved serial handshake stability across in-place reboots during system setup
+  - [ru-RU] Исправлен сбой по тайм-ауту на последнем шаге инициализации ВМ Windows на процессорах Xeon E5 и более медленных ЦП
+  - [ru-RU] Повышена стабильность обмена по последовательному порту при перезагрузках во время настройки системы
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.14.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.14.tar.gz
+
+## v1.0.13 (2026-12-16)
+
+- **Windows (x64)**：`456vm-setup-1.0.13-20261215.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`fadb8c38b3bde8c1f61b7ce75931da3f38df540e4f869a05c0963a8ec4a67f72`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.13-20261215.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.13)
+  - 新增虚拟机本地极速快照（创建、恢复、删除，付费隔离环境与免费虚拟机均支持）
+  - 免费虚拟机新增双向剪贴板与拖拽传文件、共享文件夹、本地端口转发及 Metal/Vulkan 3D 硬件加速
+  - 免费虚拟机支持 Windows 11 官方镜像 PCIe VirtIO 极速自动安装与一键挂载增强工具盘
+  - [zh-TW] 新增虛擬機本機極速快照（建立、還原、刪除，付費隔離環境與免費虛擬機均支援）
+  - [zh-TW] 免費虛擬機新增雙向剪貼簿與拖曳傳檔、共用資料夾、本機連接埠轉發及 Metal/Vulkan 3D 硬體加速
+  - [zh-TW] 免費虛擬機支援 Windows 11 官方映像 PCIe VirtIO 極速自動安裝與一鍵掛載增強工具光碟
+  - [en-US] Added instant local VM snapshots (create, restore, delete) for both Isolated Environments and Free VMs
+  - [en-US] Added bidirectional clipboard & drag-and-drop file transfer, shared folders, local port forwarding, and Metal/Vulkan 3D GPU acceleration for Free VMs
+  - [en-US] Accelerated Windows 11 ISO setup on Free VMs via PCIe VirtIO with one-click Guest Tools ISO mounting
+  - [ru-RU] Добавлены мгновенные локальные снимки ВМ (создание, восстановление, удаление) для изолированных сред и бесплатных ВМ
+  - [ru-RU] Для бесплатных ВМ добавлены двусторонний буфер обмена и перетаскивание файлов, общие папки, проброс локальных портов и 3D-ускорение Metal/Vulkan
+  - [ru-RU] Ускорена установка Windows 11 из ISO в бесплатных ВМ через PCIe VirtIO с подключением диска гостевых инструментов в один клик
+- **macOS (Apple Silicon)**：`456vm-1.0.13-mac-20261215.dmg`（最低系统：macOS 13，SHA-256：`8cb2d8d4972cc49ff87fc159c96be077a86e92e134e2dd1c9687d8ed145b34e5`）— [官方下载](https://iso.456.com.cn/456vm-1.0.13-mac-20261215.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.13)
+  - 新增虚拟机本地极速快照（创建、恢复、删除，付费隔离环境与免费虚拟机均支持）
+  - 免费虚拟机新增双向剪贴板与拖拽传文件、共享文件夹、本地端口转发及 Metal/Vulkan 3D 硬件加速
+  - 免费虚拟机支持 Windows 11 官方镜像 PCIe VirtIO 极速自动安装与一键挂载增强工具盘
+  - [zh-TW] 新增虛擬機本機極速快照（建立、還原、刪除，付費隔離環境與免費虛擬機均支援）
+  - [zh-TW] 免費虛擬機新增雙向剪貼簿與拖曳傳檔、共用資料夾、本機連接埠轉發及 Metal/Vulkan 3D 硬體加速
+  - [zh-TW] 免費虛擬機支援 Windows 11 官方映像 PCIe VirtIO 極速自動安裝與一鍵掛載增強工具光碟
+  - [en-US] Added instant local VM snapshots (create, restore, delete) for both Isolated Environments and Free VMs
+  - [en-US] Added bidirectional clipboard & drag-and-drop file transfer, shared folders, local port forwarding, and Metal/Vulkan 3D GPU acceleration for Free VMs
+  - [en-US] Accelerated Windows 11 ISO setup on Free VMs via PCIe VirtIO with one-click Guest Tools ISO mounting
+  - [ru-RU] Добавлены мгновенные локальные снимки ВМ (создание, восстановление, удаление) для изолированных сред и бесплатных ВМ
+  - [ru-RU] Для бесплатных ВМ добавлены двусторонний буфер обмена и перетаскивание файлов, общие папки, проброс локальных портов и 3D-ускорение Metal/Vulkan
+  - [ru-RU] Ускорена установка Windows 11 из ISO в бесплатных ВМ через PCIe VirtIO с подключением диска гостевых инструментов в один клик
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.13.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.13.tar.gz
+
+## v1.0.12 (2026-12-15)
+
+- **Windows (x64)**：`456vm-setup-1.0.12-20261215.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`c7efeea3cd1b1545402df5e4811313c576f1beba52a8e3f7a2e635e13901719e`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.12-20261215.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.12)
+  - 新增邀请返会员与免费虚拟机多系统自选 ISO 下载与管理
+  - 修复 Mac 与 Windows 虚拟机鼠标光标偶发不可见的问题
+  - 优化免费虚拟机删除与后台下载进度显示
+  - [zh-TW] 新增邀請返會員與免費虛擬機多系統自選 ISO 下載與管理
+  - [zh-TW] 修復 Mac 與 Windows 虛擬機滑鼠游標偶發不可見的問題
+  - [zh-TW] 優化免費虛擬機刪除與背景下載進度顯示
+  - [en-US] Added referral rewards and Free VM workspace with direct OS ISO downloads
+  - [en-US] Fixed an issue where the guest mouse cursor could become invisible on macOS and Windows
+  - [en-US] Improved Free VM deletion and background download progress display
+  - [ru-RU] Добавлены реферальные награды и бесплатные ВМ с прямой загрузкой ISO-образов ОС
+  - [ru-RU] Исправлена проблема, из-за которой курсор мыши в гостевой ОС мог становиться невидимым на macOS и Windows
+  - [ru-RU] Улучшено удаление бесплатных ВМ и отображение прогресса фоновой загрузки
+- **macOS (Apple Silicon)**：`456vm-1.0.12-mac-20261215.dmg`（最低系统：macOS 13，SHA-256：`04e7a5198e1c41cc7b112a9ade8e8abdfde8796c6ddcbdb91af419144bd8a066`）— [官方下载](https://iso.456.com.cn/456vm-1.0.12-mac-20261215.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.12)
+  - 新增邀请返会员与免费虚拟机多系统自选 ISO 下载与管理
+  - 修复 Mac 与 Windows 虚拟机鼠标光标偶发不可见的问题
+  - 优化免费虚拟机删除与后台下载进度显示
+  - [zh-TW] 新增邀請返會員與免費虛擬機多系統自選 ISO 下載與管理
+  - [zh-TW] 修復 Mac 與 Windows 虛擬機滑鼠游標偶發不可見的問題
+  - [zh-TW] 優化免費虛擬機刪除與背景下載進度顯示
+  - [en-US] Added referral rewards and Free VM workspace with direct OS ISO downloads
+  - [en-US] Fixed an issue where the guest mouse cursor could become invisible on macOS and Windows
+  - [en-US] Improved Free VM deletion and background download progress display
+  - [ru-RU] Добавлены реферальные награды и бесплатные ВМ с прямой загрузкой ISO-образов ОС
+  - [ru-RU] Исправлена проблема, из-за которой курсор мыши в гостевой ОС мог становиться невидимым на macOS и Windows
+  - [ru-RU] Улучшено удаление бесплатных ВМ и отображение прогресса фоновой загрузки
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.12.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.12.tar.gz
+
+## v1.0.11 (2026-12-15)
+
+- **Windows (x64)**：`456vm-setup-1.0.11-20261215.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`393128720626b3fd9d9177ce772b11048e1d5db7be4008f3efa1007fc30f2f75`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.11-20261215.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.11)
+  - 新增好友裂变奖励：邀请 3 名真实用户即可免费领取 3 天个人版会员（可无限叠加）
+  - 新增免费虚拟机：支持本地官方母盘一键创建、自选 ISO/IPSW 镜像及运行中热插拔 ISO
+  - 官方系统 ISO 列表支持云端动态下发与热更新
+  - [zh-TW] 新增好友裂變獎勵：邀請 3 名真實用戶即可免費領取 3 天個人版會員（可無限疊加）
+  - [zh-TW] 新增免費虛擬機：支持本地官方母盤一鍵建立、自選 ISO/IPSW 映像及運行中熱插拔 ISO
+  - [zh-TW] 官方系統 ISO 列表支持雲端動態下發與熱更新
+  - [en-US] Referral rewards: invite 3 genuine users to claim 3 free days of Personal plan (unlimited stacking)
+  - [en-US] Free VMs: create from official base images, custom ISO/IPSW installers, and live hot-swap ISO support
+  - [en-US] Cloud-managed official OS ISO catalog for instant updates
+  - [ru-RU] Реферальная программа: пригласите 3 реальных пользователей и получите 3 дня тарифа Personal бесплатно (без ограничений)
+  - [ru-RU] Бесплатные ВМ: создание из официальных образов, свои ISO/IPSW и горячая замена ISO на лету
+  - [ru-RU] Динамический облачный каталог официальных образов ОС ISO
+- **macOS (Apple Silicon)**：`456vm-1.0.11-mac-20261215.dmg`（最低系统：macOS 13，SHA-256：`770b8a57cc06cd3794ffffbb54f22738429d5339d5fed59717d7206915a43ee6`）— [官方下载](https://iso.456.com.cn/456vm-1.0.11-mac-20261215.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.11)
+  - 新增好友裂变奖励：邀请 3 名真实用户即可免费领取 3 天个人版会员（可无限叠加）
+  - 新增免费虚拟机：支持本地官方母盘一键创建、自选 ISO/IPSW 镜像及运行中热插拔 ISO
+  - 官方系统 ISO 列表支持云端动态下发与热更新
+  - [zh-TW] 新增好友裂變獎勵：邀請 3 名真實用戶即可免費領取 3 天個人版會員（可無限疊加）
+  - [zh-TW] 新增免費虛擬機：支持本地官方母盤一鍵建立、自選 ISO/IPSW 映像及運行中熱插拔 ISO
+  - [zh-TW] 官方系統 ISO 列表支持雲端動態下發與熱更新
+  - [en-US] Referral rewards: invite 3 genuine users to claim 3 free days of Personal plan (unlimited stacking)
+  - [en-US] Free VMs: create from official base images, custom ISO/IPSW installers, and live hot-swap ISO support
+  - [en-US] Cloud-managed official OS ISO catalog for instant updates
+  - [ru-RU] Реферальная программа: пригласите 3 реальных пользователей и получите 3 дня тарифа Personal бесплатно (без ограничений)
+  - [ru-RU] Бесплатные ВМ: создание из официальных образов, свои ISO/IPSW и горячая замена ISO на лету
+  - [ru-RU] Динамический облачный каталог официальных образов ОС ISO
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.11.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.11.tar.gz
+
+## v1.0.10 (2026-12-14)
+
+- **Windows (x64)**：`456vm-setup-1.0.10-20261214.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`720fafc22a90a0d09bf96292cb1c9eec45e862b53cd190817e772129d9e6624e`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.10-20261214.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.10)
+  - 新增双向复制粘贴与文件拖拽（支持 Windows 与 macOS），并修复多语言包初始化重启后的连接稳定性
+  - 硬件身份与固件隐身全面增强（AMD/Intel 平台主桥与声卡对齐、WoA PCI 设备与 UEFI 启动项去特征、全机型 SMBIOS 完整度与 ACPI 温度区补齐、每环境唯一 GPT 磁盘/分区 GUID）
+  - 新建 Windows 环境默认系统盘容量升级为 256 GB（稀疏分配）
+  - [zh-TW] 新增雙向複製貼上與檔案拖曳（支援 Windows 與 macOS），並修正多語言包初始化重新啟動後的連線穩定性
+  - [zh-TW] 硬體身分與韌體隱匿全面增強（AMD/Intel 平台主橋與音效卡對齊、WoA PCI 裝置與 UEFI 開機項目去特徵、全機型 SMBIOS 完整度與 ACPI 溫度區補齊、每環境唯一 GPT 磁碟/分割區 GUID）
+  - [zh-TW] 新建 Windows 環境預設系統碟容量升級為 256 GB（稀疏配置）
+  - [en-US] Added bidirectional clipboard sync and file drag-and-drop (Windows & macOS), and improved post-reboot stability during language pack setup
+  - [en-US] Enhanced hardware identity and firmware stealth across x64 and WoA (chipset host bridge & audio alignment, UEFI boot entry cleanup, full SMBIOS & ACPI thermal tables, per-profile GPT disk/partition GUIDs)
+  - [en-US] Increased default system disk size for new Windows profiles to 256 GB (sparse allocation)
+  - [ru-RU] Добавлены двусторонний буфер обмена и перетаскивание файлов (Windows и macOS), повышена стабильность после перезагрузки при установке языковых пакетов
+  - [ru-RU] Усилена маскировка оборудования и прошивки на x64 и WoA (мост и аудиосистема, очистка записей загрузки UEFI, полные таблицы SMBIOS и ACPI ThermalZone, уникальные GUID дисков и разделов GPT)
+  - [ru-RU] Увеличен объём системного диска по умолчанию для новых профилей Windows до 256 ГБ (разреженное выделение)
+- **macOS (Apple Silicon)**：`456vm-1.0.10-mac-20261214.dmg`（最低系统：macOS 13，SHA-256：`a1b7338b4441d8dbfc352ca58fa4e49cda51aa81d687ecf67db410b0a4f13e24`）— [官方下载](https://iso.456.com.cn/456vm-1.0.10-mac-20261214.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.10)
+  - 新增双向复制粘贴与文件拖拽（支持 Windows 与 macOS），并修复多语言包初始化重启后的连接稳定性
+  - 硬件身份与固件隐身全面增强（AMD/Intel 平台主桥与声卡对齐、WoA PCI 设备与 UEFI 启动项去特征、全机型 SMBIOS 完整度与 ACPI 温度区补齐、每环境唯一 GPT 磁盘/分区 GUID）
+  - 新建 Windows 环境默认系统盘容量升级为 256 GB（稀疏分配）
+  - [zh-TW] 新增雙向複製貼上與檔案拖曳（支援 Windows 與 macOS），並修正多語言包初始化重新啟動後的連線穩定性
+  - [zh-TW] 硬體身分與韌體隱匿全面增強（AMD/Intel 平台主橋與音效卡對齊、WoA PCI 裝置與 UEFI 開機項目去特徵、全機型 SMBIOS 完整度與 ACPI 溫度區補齊、每環境唯一 GPT 磁碟/分割區 GUID）
+  - [zh-TW] 新建 Windows 環境預設系統碟容量升級為 256 GB（稀疏配置）
+  - [en-US] Added bidirectional clipboard sync and file drag-and-drop (Windows & macOS), and improved post-reboot stability during language pack setup
+  - [en-US] Enhanced hardware identity and firmware stealth across x64 and WoA (chipset host bridge & audio alignment, UEFI boot entry cleanup, full SMBIOS & ACPI thermal tables, per-profile GPT disk/partition GUIDs)
+  - [en-US] Increased default system disk size for new Windows profiles to 256 GB (sparse allocation)
+  - [ru-RU] Добавлены двусторонний буфер обмена и перетаскивание файлов (Windows и macOS), повышена стабильность после перезагрузки при установке языковых пакетов
+  - [ru-RU] Усилена маскировка оборудования и прошивки на x64 и WoA (мост и аудиосистема, очистка записей загрузки UEFI, полные таблицы SMBIOS и ACPI ThermalZone, уникальные GUID дисков и разделов GPT)
+  - [ru-RU] Увеличен объём системного диска по умолчанию для новых профилей Windows до 256 ГБ (разреженное выделение)
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.10.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.10.tar.gz
+
+## v1.0.9 (2026-12-13)
+
+- **Windows (x64)**：`456vm-setup-1.0.9-20261213.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`b36fcbc7acdd2a695b2bbf957049c521f748dae2abbcbbbd07c736865c257f2f`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.9-20261213.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.9)
+  - 优化多环境列表刷新，减少重复传输，修复列表状态回退和切换账号后显示异常的问题。
+  - 加强系统母盘导入校验。导出诊断信息时，默认不包含截图。
+  - [zh-TW] 改善多環境清單重新整理，減少重複傳輸，修正清單狀態回復舊值及切換帳號後顯示異常的問題。
+  - [zh-TW] 加強系統母碟匯入檢查。匯出診斷資訊時，預設不包含螢幕截圖。
+  - [en-US] Reduced repeated data transfers when refreshing multiple environments. Fixed stale lists after changes or account switches.
+  - [en-US] Added base image import checks. Diagnostic exports now exclude screenshots by default.
+  - [ru-RU] Уменьшен объём передачи данных при обновлении списка сред. Исправлено отображение устаревших данных после смены аккаунта.
+  - [ru-RU] Усилена проверка базовых образов при импорте. Снимки экрана по умолчанию исключены из отчётов.
+- **macOS (Apple Silicon)**：`456vm-1.0.9-mac-20261213.dmg`（最低系统：macOS 13，SHA-256：`ae3e5db81e86a1dd3e99975b91929d27520357642987a10513e4d98e95a1cddb`）— [官方下载](https://iso.456.com.cn/456vm-1.0.9-mac-20261213.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.9)
+  - 优化多环境列表刷新，减少重复传输，修复列表状态回退和切换账号后显示异常的问题。
+  - 加强系统母盘导入校验。导出诊断信息时，默认不包含截图。
+  - [zh-TW] 改善多環境清單重新整理，減少重複傳輸，修正清單狀態回復舊值及切換帳號後顯示異常的問題。
+  - [zh-TW] 加強系統母碟匯入檢查。匯出診斷資訊時，預設不包含螢幕截圖。
+  - [en-US] Reduced repeated data transfers when refreshing multiple environments. Fixed stale lists after changes or account switches.
+  - [en-US] Added base image import checks. Diagnostic exports now exclude screenshots by default.
+  - [ru-RU] Уменьшен объём передачи данных при обновлении списка сред. Исправлено отображение устаревших данных после смены аккаунта.
+  - [ru-RU] Усилена проверка базовых образов при импорте. Снимки экрана по умолчанию исключены из отчётов.
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.9.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.9.tar.gz
+
+## v1.0.8 (2026-12-13)
+
+- **Windows (x64)**：`456vm-setup-1.0.8-20261213.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`ec7b5616598977462681d2a525267e4468d3da2b23e283a818abbae6f1285780`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.8-20261213.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.8)
+  - 修复 Windows 虚拟机中鼠标指针偶尔卡在左右双箭头、重新移入窗口后形状不正确的问题。
+  - [zh-TW] 修正 Windows 虛擬機中滑鼠指標偶爾卡在左右雙箭頭、重新移入視窗後形狀不正確的問題。
+  - [en-US] Fixed the mouse pointer getting stuck as a horizontal resize arrow or showing the wrong shape when returning to a Windows VM window.
+  - [ru-RU] Исправлена ошибка, из-за которой указатель мыши в виртуальной машине Windows оставался в виде горизонтальной двойной стрелки или отображался неправильно при возврате в окно.
+- **macOS (Apple Silicon)**：`456vm-1.0.8-mac-20261213.dmg`（最低系统：macOS 13，SHA-256：`02cf0efa75b7eb63cce7c7be797f6327c32a4b3131f70846c51929eff6b21b20`）— [官方下载](https://iso.456.com.cn/456vm-1.0.8-mac-20261213.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.8)
+  - 修复 Windows 虚拟机中鼠标指针偶尔卡在左右双箭头、重新移入窗口后形状不正确的问题。
+  - [zh-TW] 修正 Windows 虛擬機中滑鼠指標偶爾卡在左右雙箭頭、重新移入視窗後形狀不正確的問題。
+  - [en-US] Fixed the mouse pointer getting stuck as a horizontal resize arrow or showing the wrong shape when returning to a Windows VM window.
+  - [ru-RU] Исправлена ошибка, из-за которой указатель мыши в виртуальной машине Windows оставался в виде горизонтальной двойной стрелки или отображался неправильно при возврате в окно.
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.8.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.8.tar.gz
+
+## v1.0.7 (2026-12-13)
+
+- **Windows (x64)**：`456vm-setup-1.0.7-20261213.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`7ae43e42e2953550d3c9f3eaed436f3bf4e5cf9050ec57be64221503d8854db9`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.7-20261213.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.7)
+  - 系统镜像、语言包和更新支持多节点并行下载，繁忙时自动切换来源，下载中断后可续传
+  - 优化虚拟机窗口缩放和全屏切换，修复部分鼠标定位问题
+  - 新版默认使用浅色主题，可在设置中切换
+  - [zh-TW] 系統映像、語言套件和更新支援多節點平行下載，忙碌時自動切換來源，下載中斷後可續傳
+  - [zh-TW] 改善虛擬機視窗縮放與全螢幕切換，修正部分滑鼠定位問題
+  - [zh-TW] 新版預設使用淺色主題，可在設定中切換
+  - [en-US] Download system images, language packs and updates from several nodes at once. Downloads switch sources when busy and resume after interruptions.
+  - [en-US] Improved window scaling, full-screen transitions and mouse positioning.
+  - [en-US] Light mode is now the default. You can change it in Settings.
+  - [ru-RU] Образы систем, языковые пакеты и обновления загружаются с нескольких узлов одновременно. Загрузка возобновляется после обрыва и переключается на свободные узлы.
+  - [ru-RU] Улучшены масштабирование окна, переход в полноэкранный режим и позиционирование мыши.
+  - [ru-RU] По умолчанию включена светлая тема. Её можно изменить в настройках.
+- **macOS (Apple Silicon)**：`456vm-1.0.7-mac-20261213.dmg`（最低系统：macOS 13，SHA-256：`edfe671fa75d27f403c6ea9bcd66f93706d1e187363c292fa5f015dd0e88bb32`）— [官方下载](https://iso.456.com.cn/456vm-1.0.7-mac-20261213.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.7)
+  - 系统镜像、语言包和更新支持多节点并行下载，繁忙时自动切换来源，下载中断后可续传
+  - 优化虚拟机窗口缩放和全屏切换，修复部分鼠标定位问题
+  - 新版默认使用浅色主题，可在设置中切换
+  - [zh-TW] 系統映像、語言套件和更新支援多節點平行下載，忙碌時自動切換來源，下載中斷後可續傳
+  - [zh-TW] 改善虛擬機視窗縮放與全螢幕切換，修正部分滑鼠定位問題
+  - [zh-TW] 新版預設使用淺色主題，可在設定中切換
+  - [en-US] Download system images, language packs and updates from several nodes at once. Downloads switch sources when busy and resume after interruptions.
+  - [en-US] Improved window scaling, full-screen transitions and mouse positioning.
+  - [en-US] Light mode is now the default. You can change it in Settings.
+  - [ru-RU] Образы систем, языковые пакеты и обновления загружаются с нескольких узлов одновременно. Загрузка возобновляется после обрыва и переключается на свободные узлы.
+  - [ru-RU] Улучшены масштабирование окна, переход в полноэкранный режим и позиционирование мыши.
+  - [ru-RU] По умолчанию включена светлая тема. Её можно изменить в настройках.
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.7.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.7.tar.gz
+
+## v1.0.6 (2026-12-11)
+
+- **Windows (x64)**：`456vm-setup-1.0.6-20261211.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`3a3999ac7074ef0a3bb0ce6b44045e4dc345e1432ee5d3add94b46346590f4e5`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.6-20261211.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.6)
+  - 新建环境的初始化明显更快，完成后会弹出通知
+  - 虚拟机窗口始终清晰显示：屏幕放不下时自动换成合适的分辨率，不再缩放发虚
+  - 代理检测新增“微软判定的地区”，与出口国家不一致时提醒
+  - 繁体中文等语言的系统界面翻译更完整
+  - 多项细节与稳定性改进
+  - [zh-TW] 新建環境的初始化明顯更快，完成後會跳出通知
+  - [zh-TW] 虛擬機視窗始終清晰顯示：螢幕放不下時自動換成合適的解析度，不再縮放模糊
+  - [zh-TW] 代理檢測新增「微軟判定的地區」，與出口國家不一致時提醒
+  - [zh-TW] 繁體中文等語言的系統介面翻譯更完整
+  - [zh-TW] 多項細節與穩定性改進
+  - [en-US] New environments initialize much faster and notify you when they are ready
+  - [en-US] The VM window is always sharp: when it does not fit, the VM switches to a resolution that fits instead of scaling the picture
+  - [en-US] The proxy check now shows where Microsoft places the exit IP and warns when it differs from the exit country
+  - [en-US] More complete system UI translation for Traditional Chinese and other languages
+  - [en-US] Minor fixes and stability improvements
+  - [ru-RU] Новые среды инициализируются заметно быстрее и сообщают о готовности уведомлением
+  - [ru-RU] Окно ВМ всегда чёткое: если оно не помещается, ВМ переключается на подходящее разрешение вместо масштабирования картинки
+  - [ru-RU] Проверка прокси показывает, где Microsoft определяет выходной IP, и предупреждает, если это не страна выхода
+  - [ru-RU] Более полный перевод системного интерфейса для традиционного китайского и других языков
+  - [ru-RU] Мелкие исправления и повышение стабильности
+- **macOS (Apple Silicon)**：`456vm-1.0.6-mac-20261211.dmg`（最低系统：macOS 13，SHA-256：`b3510973ddfe2fc4b800831304092eac0291ec9c887ea3a99ec3644a519c155c`）— [官方下载](https://iso.456.com.cn/456vm-1.0.6-mac-20261211.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.6)
+  - 新建环境的初始化明显更快，完成后会弹出通知
+  - 虚拟机窗口始终清晰显示：屏幕放不下时自动换成合适的分辨率，不再缩放发虚
+  - 代理检测新增“微软判定的地区”，与出口国家不一致时提醒
+  - 繁体中文等语言的系统界面翻译更完整
+  - 多项细节与稳定性改进
+  - [zh-TW] 新建環境的初始化明顯更快，完成後會跳出通知
+  - [zh-TW] 虛擬機視窗始終清晰顯示：螢幕放不下時自動換成合適的解析度，不再縮放模糊
+  - [zh-TW] 代理檢測新增「微軟判定的地區」，與出口國家不一致時提醒
+  - [zh-TW] 繁體中文等語言的系統介面翻譯更完整
+  - [zh-TW] 多項細節與穩定性改進
+  - [en-US] New environments initialize much faster and notify you when they are ready
+  - [en-US] The VM window is always sharp: when it does not fit, the VM switches to a resolution that fits instead of scaling the picture
+  - [en-US] The proxy check now shows where Microsoft places the exit IP and warns when it differs from the exit country
+  - [en-US] More complete system UI translation for Traditional Chinese and other languages
+  - [en-US] Minor fixes and stability improvements
+  - [ru-RU] Новые среды инициализируются заметно быстрее и сообщают о готовности уведомлением
+  - [ru-RU] Окно ВМ всегда чёткое: если оно не помещается, ВМ переключается на подходящее разрешение вместо масштабирования картинки
+  - [ru-RU] Проверка прокси показывает, где Microsoft определяет выходной IP, и предупреждает, если это не страна выхода
+  - [ru-RU] Более полный перевод системного интерфейса для традиционного китайского и других языков
+  - [ru-RU] Мелкие исправления и повышение стабильности
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.6.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.6.tar.gz
+
+## v1.0.5 (2026-12-11)
+
+- **Windows (x64)**：`456vm-setup-1.0.5-20261211.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`a86fbb5a3eec19d05ef38532e8c391ce01a9265361f891896e06fa0137ab08b3`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.5-20261211.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.5)
+  - 修复虚拟机窗口的鼠标问题：指针与实际鼠标位置一致，鼠标可以自由移出窗口
+  - 点「打开」后虚拟机窗口会显示到最前面（任务栏按钮闪烁提示），并新增「显示窗口」按钮
+  - 有新版本或母盘更新时会及时提示
+  - 多项细节与稳定性改进
+  - [zh-TW] 修正虛擬機視窗的滑鼠問題：指標與實際滑鼠位置一致，滑鼠可以自由移出視窗
+  - [zh-TW] 按下「開啟」後虛擬機視窗會顯示到最前面（工作列按鈕閃爍提示），並新增「顯示視窗」按鈕
+  - [zh-TW] 有新版本或母碟更新時會即時提示
+  - [zh-TW] 多項細節與穩定性改進
+  - [en-US] Fixed the mouse in the VM window: the pointer now matches your real mouse and moves freely out of the window
+  - [en-US] After you click Start, the VM window comes to the front (its taskbar button flashes), and there is a new Show window button
+  - [en-US] New app versions and base image updates are now announced promptly
+  - [en-US] Many minor fixes and stability improvements
+  - [ru-RU] Исправлена работа мыши в окне виртуальной машины: указатель совпадает с реальной мышью и свободно выходит за пределы окна
+  - [ru-RU] После нажатия «Запустить» окно виртуальной машины выводится на передний план (кнопка на панели задач мигает); добавлена кнопка «Показать окно»
+  - [ru-RU] О новых версиях программы и обновлениях базовых образов теперь сообщается сразу
+  - [ru-RU] Множество мелких исправлений и улучшений стабильности
+- **macOS (Apple Silicon)**：`456vm-1.0.5-mac-20261211.dmg`（最低系统：macOS 13，SHA-256：`6f28a36373b08340cf10da921d9227b261109e2975a233c1fd55983724b2f939`）— [官方下载](https://iso.456.com.cn/456vm-1.0.5-mac-20261211.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.5)
+  - 点击“打开”后虚拟机窗口会显示在最前面，并新增“显示窗口”按钮
+  - 有新版本或母盘更新时会及时提示
+  - 多项细节与稳定性改进
+  - [zh-TW] 點擊「開啟」後虛擬機視窗會顯示在最前面，並新增「顯示視窗」按鈕
+  - [zh-TW] 有新版本或母碟更新時會及時提示
+  - [zh-TW] 多項細節與穩定性改進
+  - [en-US] After you click Start, the VM window comes to the front; new Show window button
+  - [en-US] New app versions and base image updates are now announced promptly
+  - [en-US] Minor fixes and stability improvements
+  - [ru-RU] После нажатия «Запустить» окно ВМ выводится на передний план; новая кнопка «Показать окно»
+  - [ru-RU] О новых версиях приложения и обновлениях базовых образов теперь сообщается сразу
+  - [ru-RU] Мелкие исправления и повышение стабильности
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.5.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.5.tar.gz
+
+## v1.0.4 (2026-12-11)
+
+- **Windows (x64)**：`456vm-setup-1.0.4-20261211.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`9892fd01babe6a14604f6629094bb8bd93cf7ba30c29b4269710734e474f89f8`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.4-20261211.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.4)
+  - 修复用较早母盘创建的环境开机卡住、进不了 Windows 的问题
+  - 环境初始化出问题时更快停下并说明原因，可在设置中导出诊断信息
+  - 付款时直接显示支付宝二维码，用支付宝扫一扫即可付款
+  - 任务栏和窗口图标更清晰
+  - 每个环境使用各自独立的固件标识
+  - 改进 Intel 电脑上的兼容性，以及多项细节与稳定性改进
+  - [zh-TW] 修正以較早母碟建立的環境開機卡住、無法進入 Windows 的問題
+  - [zh-TW] 環境初始化出問題時更快停下並說明原因，可在設定中匯出診斷資訊
+  - [zh-TW] 付款時直接顯示支付寶 QR Code，用支付寶掃一掃即可付款
+  - [zh-TW] 工作列與視窗圖示更清晰
+  - [zh-TW] 每個環境使用各自獨立的韌體識別資訊
+  - [zh-TW] 改進 Intel 電腦上的相容性，以及多項細節與穩定性改進
+  - [en-US] Fixed profiles created from older base images getting stuck at startup instead of booting Windows
+  - [en-US] Initialization problems now stop sooner with a clear reason, and diagnostics can be exported in Settings
+  - [en-US] Checkout shows an Alipay QR code right away: scan it with Alipay to pay
+  - [en-US] Sharper taskbar and window icons
+  - [en-US] Each profile now has its own firmware identity
+  - [en-US] Better compatibility on Intel PCs, plus minor fixes and stability improvements
+  - [ru-RU] Исправлено зависание при запуске профилей, созданных из старых базовых образов
+  - [ru-RU] Сбой инициализации теперь выявляется быстрее и с понятной причиной; диагностику можно экспортировать в настройках
+  - [ru-RU] При оплате сразу показывается QR-код Alipay: отсканируйте его в Alipay
+  - [ru-RU] Более чёткие значки на панели задач и в окнах
+  - [ru-RU] У каждого профиля теперь своя идентификация прошивки
+  - [ru-RU] Улучшена совместимость с компьютерами на Intel, а также мелкие исправления и повышение стабильности
+- **macOS (Apple Silicon)**：`456vm-1.0.4-mac-20261211.dmg`（最低系统：macOS 13，SHA-256：`aea3296488ed0c2f26e9355105dbae36dc8bd3c2075c22bcec94020a5b9fc53d`）— [官方下载](https://iso.456.com.cn/456vm-1.0.4-mac-20261211.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.4)
+  - 环境初始化出问题时更快停下并说明原因，可在设置中导出诊断信息
+  - 付款时直接显示支付宝二维码，用支付宝扫一扫即可付款
+  - 应用图标更清晰，程序坞里的虚拟机窗口也显示应用图标
+  - 多项细节与稳定性改进
+  - [zh-TW] 環境初始化出問題時更快停下並說明原因，可在設定中匯出診斷資訊
+  - [zh-TW] 付款時直接顯示支付寶 QR Code，用支付寶掃一掃即可付款
+  - [zh-TW] 應用程式圖示更清晰，Dock 裡的虛擬機視窗也顯示應用程式圖示
+  - [zh-TW] 多項細節與穩定性改進
+  - [en-US] Initialization problems now stop sooner with a clear reason, and diagnostics can be exported in Settings
+  - [en-US] Checkout shows an Alipay QR code right away: scan it with Alipay to pay
+  - [en-US] Sharper app icon, now also shown for VM windows in the Dock
+  - [en-US] Minor fixes and stability improvements
+  - [ru-RU] Сбой инициализации теперь выявляется быстрее и с понятной причиной; диагностику можно экспортировать в настройках
+  - [ru-RU] При оплате сразу показывается QR-код Alipay: отсканируйте его в Alipay
+  - [ru-RU] Более чёткий значок приложения, теперь и у окон ВМ в Dock
+  - [ru-RU] Мелкие исправления и повышение стабильности
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.4.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.4.tar.gz
+
+## v1.0.3 (2026-12-10)
+
+- **Windows (x64)**：`456vm-setup-1.0.3-20261210.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`208b8b73f442a4695a943d5a83128df3ce9657c696639907b77e473af266ac86`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.3-20261210.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.3)
+  - 安装包已使用代码签名证书签名，安装时显示已验证的发布者
+  - 多项细节与稳定性改进
+  - [zh-TW] 安裝程式已使用程式碼簽章憑證簽署，安裝時顯示已驗證的發行者
+  - [zh-TW] 多項細節與穩定性改進
+  - [en-US] The installer is now code-signed and shows a verified publisher
+  - [en-US] Minor fixes and stability improvements
+  - [ru-RU] Установщик подписан сертификатом подписи кода и показывает проверенного издателя
+  - [ru-RU] Мелкие исправления и повышение стабильности
+- **macOS (Apple Silicon)**：`456vm-1.0.3-mac-20261210.dmg`（最低系统：macOS 13，SHA-256：`19d549f1a86edbffa316b3b37251df281cd1e99ff846cc41d0e3c6ceeaa213aa`）— [官方下载](https://iso.456.com.cn/456vm-1.0.3-mac-20261210.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.3)
+  - 安装包已通过苹果公证，下载后可直接打开
+  - 多项细节与稳定性改进
+  - [zh-TW] 安裝包已通過蘋果公證，下載後可直接開啟
+  - [zh-TW] 多項細節與穩定性改進
+  - [en-US] The installer is now notarized by Apple and opens without extra steps
+  - [en-US] Minor fixes and stability improvements
+  - [ru-RU] Установщик заверен Apple и открывается без дополнительных шагов
+  - [ru-RU] Мелкие исправления и повышение стабильности
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.3.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.3.tar.gz
+
+## v1.0.2 (2026-12-10)
+
+- **Windows (x64)**：`456vm-setup-1.0.2-20261210.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`681334175347b2ef06faae7e69bd8fcb0479e7a57267c772743757beb6240e07`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.2-20261210.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.2)
+  - 新增俄语界面
+  - 在线购买改为手机付款：扫码后在手机上选择支付宝或微信支付
+  - 多项稳定性与安全改进
+  - [zh-TW] 新增俄語介面
+  - [zh-TW] 線上購買改為手機付款：掃碼後在手機上選擇支付寶或微信支付
+  - [zh-TW] 多項穩定性與安全性改進
+  - [en-US] Russian interface added
+  - [en-US] Online purchases now finish on your phone: scan the code, then choose Alipay or WeChat Pay
+  - [en-US] Stability and security improvements
+  - [ru-RU] Добавлен русский интерфейс
+  - [ru-RU] Онлайн-покупка теперь завершается на телефоне: отсканируйте код и выберите Alipay или WeChat Pay
+  - [ru-RU] Улучшения стабильности и безопасности
+- **macOS (Apple Silicon)**：`456vm-1.0.2-mac-20261210.dmg`（最低系统：macOS 13，SHA-256：`11edd7a8da2882b5d949b585e700b82e8e1f587dc7131a29851fd7e828f3c35a`）— [官方下载](https://iso.456.com.cn/456vm-1.0.2-mac-20261210.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.2)
+  - 新增俄语界面
+  - 在线购买改为手机付款：扫码后在手机上选择支付宝或微信支付
+  - 多项稳定性与安全改进
+  - [zh-TW] 新增俄語介面
+  - [zh-TW] 線上購買改為手機付款：掃碼後在手機上選擇支付寶或微信支付
+  - [zh-TW] 多項穩定性與安全性改進
+  - [en-US] Russian interface added
+  - [en-US] Online purchases now finish on your phone: scan the code, then choose Alipay or WeChat Pay
+  - [en-US] Stability and security improvements
+  - [ru-RU] Добавлен русский интерфейс
+  - [ru-RU] Онлайн-покупка теперь завершается на телефоне: отсканируйте код и выберите Alipay или WeChat Pay
+  - [ru-RU] Улучшения стабильности и безопасности
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.2.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.2.tar.gz
+
+## v1.0.1 (2026-12-10)
+
+- **Windows (x64)**：`456vm-setup-1.0.1-20261210.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`852645e77a1374385d52694950f4d8861c948e45e84c66b1e0c6ce27df565bd2`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.1-20261210.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.1)
+  - 新建环境的系统标识与所选地区更一致
+  - 客户端打开官网页面时使用当前界面语言
+  - 下载、初始化与稳定性多项改进
+  - [zh-TW] 新建環境的系統識別與所選地區更一致
+  - [zh-TW] 用戶端開啟官網頁面時使用目前的介面語言
+  - [zh-TW] 下載、初始化與穩定性多項改進
+  - [en-US] New environments match their chosen region more consistently
+  - [en-US] Website links open in the app's current language
+  - [en-US] Improvements to downloads, setup and stability
+- **macOS (Apple Silicon)**：`456vm-1.0.1-mac-20261210.dmg`（最低系统：macOS 13，SHA-256：`875c53f81bc2d8f3877762ce1201035a3e4ee8ce13c625154321f4f9d139afe6`）— [官方下载](https://iso.456.com.cn/456vm-1.0.1-mac-20261210.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.1)
+  - 新建环境的系统标识与所选地区更一致
+  - 客户端打开官网页面时使用当前界面语言
+  - 下载、初始化与稳定性多项改进
+  - [zh-TW] 新建環境的系統識別與所選地區更一致
+  - [zh-TW] 用戶端開啟官網頁面時使用目前的介面語言
+  - [zh-TW] 下載、初始化與穩定性多項改進
+  - [en-US] New environments match their chosen region more consistently
+  - [en-US] Website links open in the app's current language
+  - [en-US] Improvements to downloads, setup and stability
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.1.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.1.tar.gz
+
+## v1.0.0 (2026-12-10)
+
+- **Windows (x64)**：`456vm-setup-1.0.0-20261210.exe`（最低系统：Windows 10 / 11 64 位，SHA-256：`7abfae9deb77e939bc85df523990988141a00a5682608c6147c87182417b6d3e`）— [官方下载](https://iso.456.com.cn/456vm-setup-1.0.0-20261210.exe) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.0)
+  - 首个公开版本
+  - [zh-TW] 首個公開版本
+  - [en-US] First public release
+- **macOS (Apple Silicon)**：`456vm-1.0.0-mac-20261210.dmg`（最低系统：macOS 13，SHA-256：`e5a1f7b7510011ea9d293cea56776bc227423bba5ec2ef4a6f26fbe61aebcec6`）— [官方下载](https://iso.456.com.cn/456vm-1.0.0-mac-20261210.dmg) · [GitHub Release](https://github.com/chaoren999/456vm/releases/tag/v1.0.0)
+  - 首个公开版本
+  - [zh-TW] 首個公開版本
+  - [en-US] First public release
+- **GPL 对应源码包**：`456vm-proxycore-src-1.0.0.tar.gz` — https://iso.456.com.cn/456vm-proxycore-src-1.0.0.tar.gz
