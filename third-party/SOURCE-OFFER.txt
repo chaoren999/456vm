@@ -1,0 +1,113 @@
+456 虚拟系统 / 456 VM：开源软件与源码获取方式
+Open-source software in 456 VM and how to obtain the source code
+======================================================================
+
+本软件随附的虚拟机程序 QEMU 及其固件、依赖库是第三方开源软件，各自按自己的许可证发布。
+它们的许可证文本、我们对 QEMU 的全部修改（补丁文件）以及构建脚本，都在本文件所在的 licenses 目录里：
+
+  Windows 版   安装目录\qemu\licenses\
+  Mac 版       456 虚拟系统.app/Contents/Resources/licenses/
+
+本软件的其余部分（界面、后台服务等）不是开源软件；用户协议中的限制不影响您依照下列开源许可证
+对这些开源组件享有的权利。
+
+一、QEMU（GNU 通用公共许可证第 2 版，GPL-2.0；部分文件为 LGPL-2.1 等，见 qemu/LICENSE）
+----------------------------------------------------------------------
+  Windows 版：QEMU 10.0.16（qemu-system-x86_64、qemu-img），在官方源码上应用 qemu/456vm-qemu-10.0.16.patch。
+  Mac 版：    QEMU 11.1.4（qemu-system-aarch64、qemu-img），在官方源码上应用 qemu/456vm-qemu-11.1.4-macos-cocoa.patch。
+
+  完整的对应源码由三部分组成：
+    1. 官方源码包 qemu-10.0.16.tar.xz / qemu-11.1.4.tar.xz（https://download.qemu.org/），未经其他改动；
+    2. 上述补丁文件（已随本软件提供，位于 licenses/qemu/）；
+    3. 构建脚本（已随本软件提供，位于 licenses/build/），按脚本开头的说明即可重新构建出同样的程序。
+       Mac 版的 build-macos-portable.sh 可以在 licenses/build/ 里原地运行（它从 ../qemu/ 取补丁）。
+
+二、固件与启动 ROM（见 FIRMWARE.txt）
+----------------------------------------------------------------------
+  网卡启动 ROM（efi-*.rom、pxe-*.rom）来自 iPXE（GPL-2.0-or-later），SeaBIOS / SeaVGABIOS 为 LGPL-3.0，
+  UEFI 固件来自 EDK II（BSD-2-Clause-Patent 等）。除 FIRMWARE.txt 另有说明外，它们取自 QEMU 官方源码包，未经修改；
+  对应源码在 QEMU 官方源码包的 roms/ 目录里。
+
+三、依赖库
+----------------------------------------------------------------------
+  Windows 版：以动态库（DLL）形式随附的 GLib（LGPL-2.1-or-later）、SDL、pixman、zstd 等，取自 MSYS2 软件源，未经修改；
+              每个 DLL 所属的软件包、版本与许可证见 msys2/PACKAGES.txt，源码见 https://packages.msys2.org/ 对应软件包页面。
+  Mac 版：    GLib 2.84.4（LGPL-2.1-or-later）、proxy-libintl（LGPL-2.1-or-later）、PCRE2、libffi、pixman、zstd、
+              libslirp、libfdt，按 licenses/build/build-macos-portable.sh 列出的官方源码包与校验值静态链接，未经修改。
+
+四、书面承诺：索取源码
+----------------------------------------------------------------------
+  自您获得本软件之日起三年内，任何人都可以向我们（西安网络盾网络技术有限公司）索取上述 GPL / LGPL 组件的完整对应源码
+  （官方源码包、我们的补丁与构建脚本）的机器可读副本。我们将通过网络下载的方式免费提供；如您要求以实物介质提供，
+  只收取不超过介质与邮寄成本的费用。
+
+  索取方式（任选其一），请说明您使用的软件版本号与平台（Windows / Mac）：
+    - 官方客服微信：二维码在客户端的“技术支持”窗口里，也在官网的联系客服页 https://456.com.cn/contact ；
+    - 邮寄：西安网络盾网络技术有限公司，陕西省西安市未央区。
+
+  不索取也可以直接下载：
+    - QEMU 官方源码包：Windows 版 https://download.qemu.org/qemu-10.0.16.tar.xz
+                       Mac 版     https://download.qemu.org/qemu-11.1.4.tar.xz
+      （我们的补丁与构建脚本已随本软件提供，见上文第一部分）；
+    - 代理组件 456vm-proxycore（基于 sing-box，GPL-3.0-or-later）每个版本的完整对应源码可从下面的地址免费下载：
+      https://iso.456.com.cn/456vm-proxycore-src-<版本号>.tar.gz
+      它的许可说明见 licenses 文件夹里的 456vm-proxycore/NOTICE.txt（Windows 版：安装目录\licenses\456vm-proxycore\）。
+
+======================================================================
+English
+======================================================================
+
+456 VM ships the QEMU machine emulator together with its firmware and supporting libraries. They are third-party
+open-source software, each under its own licence. The licence texts, every modification we made to QEMU (as patch
+files) and the build scripts are in the "licenses" directory that contains this file:
+
+  Windows   <install dir>\qemu\licenses\
+  macOS     456 虚拟系统.app/Contents/Resources/licenses/
+
+The rest of 456 VM (user interface, background service) is not open source. Nothing in the 456 VM terms of service
+limits the rights you have in these components under their open-source licences.
+
+1. QEMU: GNU General Public License version 2 (some files under LGPL-2.1 and others, see qemu/LICENSE)
+   Windows: QEMU 10.0.16 built from the official source with qemu/456vm-qemu-10.0.16.patch applied.
+   macOS:   QEMU 11.1.4 built from the official source with qemu/456vm-qemu-11.1.4-macos-cocoa.patch applied.
+   Complete corresponding source = the official tarball (qemu-10.0.16.tar.xz / qemu-11.1.4.tar.xz from
+   https://download.qemu.org/, otherwise unmodified) + the patch file (licenses/qemu/) + the build scripts
+   (licenses/build/). The macOS script build-macos-portable.sh runs in place from licenses/build/ (it takes the
+   patch from ../qemu/); see the instructions at its top.
+
+2. Firmware and option ROMs: see FIRMWARE.txt. Network boot ROMs come from iPXE (GPL-2.0-or-later), SeaBIOS and
+   SeaVGABIOS are LGPL-3.0, the UEFI firmware comes from EDK II (BSD-2-Clause-Patent and others). Unless FIRMWARE.txt
+   says otherwise they are taken unmodified from the official QEMU source tarball; their source is in its roms/ directory.
+
+3. Libraries. Windows: GLib (LGPL-2.1-or-later), SDL, pixman, zstd and others are shipped as unmodified DLLs from the
+   MSYS2 repositories; msys2/PACKAGES.txt lists package, version and licence of every DLL, and the source is available
+   from the package pages at https://packages.msys2.org/. macOS: GLib 2.84.4 and proxy-libintl (LGPL-2.1-or-later),
+   PCRE2, libffi, pixman, zstd, libslirp and libfdt are statically linked, unmodified, from the official source
+   tarballs listed with checksums in licenses/build/build-macos-portable.sh.
+
+4. Written offer. For three years from the date you received this software, we (西安网络盾网络技术有限公司) will
+   give any third party a complete machine-readable copy of the corresponding source code of the GPL / LGPL components
+   above (official source tarballs, our patches and the build scripts). It is provided free of charge by download; if
+   you ask for a physical medium we charge no more than the cost of the medium and postage.
+   To request it, use either channel below and state the version of the software and the platform (Windows / macOS):
+     - our official customer service on WeChat: the QR code is in the app's "Support" window and on the contact page
+       of our website, https://456.com.cn/contact ;
+     - by post: 西安网络盾网络技术有限公司, 陕西省西安市未央区, China.
+   You can also download the source directly, without asking:
+     - QEMU official source: Windows https://download.qemu.org/qemu-10.0.16.tar.xz
+                             macOS   https://download.qemu.org/qemu-11.1.4.tar.xz
+       (our patches and build scripts ship with this software, see section 1);
+     - the proxy component 456vm-proxycore (based on sing-box, GPL-3.0-or-later): the complete corresponding source of
+       each version is available from the same place as the installers,
+       https://iso.456.com.cn/456vm-proxycore-src-<version>.tar.gz ; its notice is 456vm-proxycore/NOTICE.txt in the
+       licenses folder (Windows: <install dir>\licenses\456vm-proxycore\).
+
+----------------------------------------------------------------------
+官方 GitHub 公开镜像仓库 / Official GitHub Public Mirror
+----------------------------------------------------------------------
+上述 QEMU 补丁、构建脚本及每个正式版本的 456vm-proxycore-src-<版本号>.tar.gz 对应源码包亦同步公开在：
+  https://github.com/chaoren999/456vm
+  https://github.com/chaoren999/456vm/releases
+The QEMU patches, build scripts and each release's 456vm-proxycore-src-<version>.tar.gz archive are also mirrored at:
+  https://github.com/chaoren999/456vm
+  https://github.com/chaoren999/456vm/releases

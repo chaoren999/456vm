@@ -1,0 +1,37 @@
+456 虚拟系统随附的固件与启动 ROM / Firmware and option ROMs shipped with 456 VM
+======================================================================
+
+这些文件位于 QEMU 的数据目录（Windows 版：安装目录\qemu\share\；Mac 版：456 虚拟系统.app/Contents/Resources/share/qemu/）。
+除下面注明“有改动”的以外，都取自 QEMU 官方源码包的 pc-bios/ 目录（或 QEMU 官方构建），未经修改；
+对应源码在 QEMU 官方源码包（https://download.qemu.org/）的 roms/ 目录里。索取源码的方式见 SOURCE-OFFER.txt。
+
+These files live in QEMU's data directory. Unless marked "modified" below they are taken unmodified from the
+pc-bios/ directory of the official QEMU source tarball (or an official QEMU build); the corresponding source is in
+the roms/ directory of that tarball (https://download.qemu.org/). See SOURCE-OFFER.txt for how to request source.
+
+  文件 File                              来源 Origin        许可证 Licence                 许可证文本 Licence text
+  -------------------------------------  -----------------  -----------------------------  ---------------------------
+  efi-*.rom, pxe-*.rom                   iPXE               GPL-2.0-or-later (或 UBDL)      firmware/ipxe/ 或 qemu/COPYING
+  bios*.bin                              SeaBIOS            LGPL-3.0                       firmware/seabios/
+  vgabios*.bin                           SeaVGABIOS         LGPL-3.0                       firmware/seabios/
+  qboot.rom                              qboot              见 firmware/qboot/LICENSE      firmware/qboot/
+  kvmvapic.bin, linuxboot*.bin,
+  multiboot*.bin, pvh.bin                QEMU (optionrom)   GPL-2.0-or-later               qemu/COPYING
+  edk2-*.fd                              EDK II (TianoCore) BSD-2-Clause-Patent 等 others  firmware/edk2-licenses.txt
+  keymaps/*, 图标 icons                   QEMU               GPL-2.0-or-later               qemu/COPYING
+
+有改动的文件 / Modified files:
+
+  edk2-x86_64-code*.fd（Windows 版）、edk2-aarch64-code*.fd（Mac 版）：把固件自带的启动标志图换成 456 标志；
+  另按机型改写固件里的厂商名 / 修订号与 ACPI 表头字段（edk2-*-code-<机型类别>.fd）。EDK II 以 BSD-2-Clause-Patent
+  等许可证发布，允许修改后以二进制形式再分发；改写所用的脚本随安装包提供（Windows 版 build/ovmf_variants.py，
+  Mac 版 build/ovmf_variants.py 与 build/aavmf_variants.py）。Mac 版的 edk2-aarch64-code-*.fd 只保留镜像有内容的
+  前 2 MiB，其余部分全为 0。
+  The boot logo embedded in the UEFI firmware is replaced with the 456 logo; the firmware vendor name / revision and
+  ACPI table header fields are also rewritten per machine model (edk2-*-code-<variant>.fd). EDK II's licences permit
+  redistribution of modified binaries; the scripts that perform the rewrite ship with the installers
+  (build/ovmf_variants.py; on macOS also build/aavmf_variants.py). The macOS edk2-aarch64-code-*.fd files keep only
+  the first 2 MiB of the image; the rest of it is all zeros.
+
+Mac 版只随附 edk2-aarch64-code*.fd、edk2-arm-vars.fd 与 efi-virtio.rom（iPXE）。
+The macOS build ships only edk2-aarch64-code*.fd, edk2-arm-vars.fd and efi-virtio.rom (iPXE).
